@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Spaces is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://spacesos.com/
+Spaces provides a communication layer for AI agents, offering an API and MCP server that enables agents to interact with user accounts on platforms such as Instagram, WhatsApp, LinkedIn, Messenger, and Telegram. The service abstracts the complexities of each platform, allowing developers to integrate multi-channel messaging capabilities into their AI applications with a unified interface. By handling authentication, message formatting, and delivery, Spaces simplifies building conversational experiences across popular social and messaging networks.
+
+**Areas:** Company · AI · Messaging · Integration · Communication
+
+## Spaces on APIs.io
+
+Everything profiled for Spaces is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spacesos-com/](https://apis.io/providers/spacesos-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Spaces Messaging API](https://apis.io/apis/spacesos-com/spaces-messaging-api/) — Messaging API for Spaces enabling AI agents to send messages across platforms.
+- [Spaces API API](https://apis.io/apis/spacesos-com/spaces-api-api/) — Messaging API for Spaces. Keys start with spc_live_. Send them as Authorization: Bearer. Docs: https://www.spacesos.com/docs/agents. What counts as an…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Spacesos Com Webhooks](https://apis.io/asyncapis/spacesos-com/spacesos-com-webhooks/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Cursor](https://apis.io/schemas/spacesos-com/spacesos-com-cursor/)
+- [WebhookEvent](https://apis.io/schemas/spacesos-com/spacesos-com-webhook-event/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Spacesos Com Context](https://apis.io/jsonld/spacesos-com/spacesos-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Spaces API Rules](https://apis.io/rules/spacesos-com/spacesos-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Spaces Authentication](https://apis.io/security/spacesos-com/spacesos-com-authentication/)
+- [Spaces Domain Security](https://apis.io/security/spacesos-com/spacesos-com-domain-security/)
+- [Spaces Vulnerability Disclosure](https://apis.io/security/spacesos-com/spacesos-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Spaces Plans Pricing](https://apis.io/plans/spacesos-com/spacesos-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://spacesos.com/)
+- [Documentation](https://www.spacesos.com/docs)
+- [API reference](https://www.spacesos.com/docs/reference)
+- [Pricing](https://www.spacesos.com/pricing)
+- [Support](https://www.spacesos.com/support)
+- [Changelog](https://www.spacesos.com/changelog)
+- [Blog](https://www.spacesos.com/blog)
+- [Security](https://www.spacesos.com/security)
+- [Terms of service](https://www.spacesos.com/terms)
+- [Privacy policy](https://www.spacesos.com/privacy)
+- [Status](https://www.spacesos.com/status)
+
+## API Evangelist rating
+
+**Kin Score 65.6** — strong · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 61.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 60.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 46.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 28.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spacesos-com/](https://apis.io/providers/spacesos-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Spaces: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/spacesos-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
